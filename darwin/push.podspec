@@ -19,6 +19,9 @@ Push notifications in Flutter without firebase_messaging for Android, iOS and ma
   # without an import; see the `#if SWIFT_PACKAGE` guards in the Swift sources.
   s.source_files = 'push/Sources/push/**/*.swift',
                    'push/Sources/push_pigeon/**/*.{h,m}'
+  # Privacy manifest, as per
+  # https://docs.flutter.dev/packages-and-plugins/swift-package-manager/for-plugin-authors
+  s.resource_bundles = {'push_privacy' => ['push/Sources/push/PrivacyInfo.xcprivacy']}
   s.public_header_files = 'push/Sources/push_pigeon/include/**/*.h'
   # As per https://docs.flutter.dev/packages-and-plugins/developing-packages#shared-ios-and-macos-implementations
   s.ios.dependency 'Flutter'

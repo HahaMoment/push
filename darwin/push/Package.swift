@@ -32,7 +32,10 @@ let package = Package(
                 "push_pigeon",
                 .product(name: "FlutterFramework", package: "FlutterFramework"),
             ],
-            path: "Sources/push"
+            path: "Sources/push",
+            resources: [
+                .process("PrivacyInfo.xcprivacy"),
+            ]
         ),
     ]
 )
