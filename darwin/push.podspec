@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
   s.description      = <<-DESC
 Push notifications in Flutter without firebase_messaging for Android, iOS and macOS.
                        DESC
-  s.homepage         = 'https://github.com/ben-xD/push'
+  s.homepage         = 'https://push.orth.uk'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Ben Butterworth' => 'push@orth.uk' }
   s.source           = { :path => '.' }
