@@ -4,7 +4,7 @@ import 'package:pigeon/pigeon.dart';
 // Files are relative to root of package (push/push)
 @ConfigurePigeon(PigeonOptions(
   dartOut: './lib/src/serialization/push_api.dart',
-  dartTestOut: './test/serialization/push_api_test.dart',
+  dartTestOut: './test/serialization/test_push_api.dart',
   objcHeaderOut:
       './darwin/push/Sources/push_pigeon/include/push_pigeon/PushApi.h',
   objcSourceOut: './darwin/push/Sources/push_pigeon/PushApi.m',

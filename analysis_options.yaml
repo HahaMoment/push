@@ -9,4 +9,4 @@ include: package:flutter_lints/flutter.yaml
 
 analyzer:
   # generated code
-  exclude: ["test/serialization/push_api_test.dart"]
+  exclude: ["test/serialization/test_push_api.dart"]
