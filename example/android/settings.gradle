@@ -19,8 +19,10 @@ pluginManagement {
 plugins {
     id "dev.flutter.flutter-plugin-loader" version "1.0.0"
     // Versions available on https://mvnrepository.com/artifact/com.android.tools.build/gradle?repo=google
-    id "com.android.application" version "8.7.3" apply false
-    id "org.jetbrains.kotlin.android" version "2.0.0-RC1" apply false
+    id "com.android.application" version "9.5.3" apply false
+    // Not applied anywhere. Declaring it puts KGP 2.5.0 on the build classpath, which sets
+    // the compiler AGP's built-in Kotlin uses.
+    id "org.jetbrains.kotlin.android" version "2.5.0" apply false
     // This was manually added. Versions available on https://mvnrepository.com/artifact/com.google.gms/google-services?repo=google
     id "com.google.gms.google-services" version "4.4.2" apply false
     // This was added to use "JVM Toolchain". See https://kotlinlang.org/docs/gradle-configure-project.html
