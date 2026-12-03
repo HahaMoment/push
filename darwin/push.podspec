@@ -4,12 +4,12 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'push'
-  s.version          = '0.0.1'
+  s.version          = '3.5.0'
   s.summary          = 'Push notifications in Flutter without firebase_messaging.'
   s.description      = <<-DESC
-A new flutter plugin project.
+Push notifications in Flutter without firebase_messaging for Android, iOS and macOS.
                        DESC
-  s.homepage         = 'https://push.orth.uk'
+  s.homepage         = 'https://github.com/ben-xD/push'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Ben Butterworth' => 'push@orth.uk' }
   s.source           = { :path => '.' }

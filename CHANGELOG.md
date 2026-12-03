@@ -1,3 +1,16 @@
+## 3.5.0
+
+- feat(android): migrate to built-in Kotlin (AGP 9 compatible). The plugin no
+  longer applies the Kotlin Gradle Plugin or pins AGP/KGP versions; both come
+  from the host app. This removes the "app uses the following plugins that
+  apply Kotlin Gradle Plugin" warning.
+- **Minimum Flutter raised to 3.44.0 and Dart to 3.12.0**, the first release
+  with built-in Kotlin support for plugins.
+- feat(darwin): add a privacy manifest (`PrivacyInfo.xcprivacy`). The plugin
+  uses no required-reason APIs, collects no data and does no tracking.
+- fix(darwin): the CocoaPods podspec now carries the real version, summary and
+  homepage.
+
 ## 3.4.0
 
 - feat(darwin): add Swift Package Manager support. CocoaPods keeps working; both
